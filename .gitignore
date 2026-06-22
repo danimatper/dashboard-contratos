@@ -1,0 +1,14 @@
+# Datos reales (no se publican)
+*.xlsx
+*.xls
+.cache_dashboard.json
+*.cache*
+DASHBOARD_CONTRATOS.html
+RESUMEN_PENDIENTES.xlsx
+
+# Ejecutable empaquetado
+*.exe
+
+# Python
+__pycache__/
+*.py[cod]
